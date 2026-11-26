@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Казино</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="casino">
+    <h1>🎰 Казино</h1>
+    <p class="player-name">Гравець: <span id="playerName"></span></p>
+
+    <section class="slot-machine" aria-label="Ігровий автомат">
+      <div id="reels" class="reels" aria-live="polite">
+        <span class="reel">🍒</span>
+        <span class="reel">🍋</span>
+        <span class="reel">🍇</span>
+      </div>
+      <button id="playButton" type="button">Грати</button>
+      <p id="result" aria-live="polite">Натисніть «Грати»</p>
+      <p class="attempts">Спроби: <span id="attempts">3</span></p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
